@@ -163,7 +163,7 @@ export default function Contact() {
       <div className="contact-footer">
 
         <div className="copyright">
-          © 2025 Divya Sri. All rights reserved.
+           © {new Date().getFullYear()} Divya Sri. All rights reserved.
         </div>
 
         <div className="heart">
