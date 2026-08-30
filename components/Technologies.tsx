@@ -69,7 +69,7 @@ const technologies = [
 export default function TechStack() {
   return (
     <section
-      id="skills"
+      id="technologies"
       className="relative min-h-[250px] overflow-hidden bg-[#030405]"
     >
       {/* =========================================
@@ -98,9 +98,9 @@ export default function TechStack() {
           CONTENT
       ========================================= */}
 
-      <div className="relative z-10 mx-auto flex min-h-[250px] max-w-7xl items-center px-6 py-8 md:px-10">
+      <div className="relative z-10 mx-auto flex min-h-[250px] max-w-7xl items-center px-5 py-10 sm:px-6 md:px-10 md:py-8">
 
-        <div className="flex w-full items-center gap-8 lg:gap-10">
+        <div className="flex w-full flex-col items-center gap-8 md:flex-row md:items-center lg:gap-10">
 
           {/* =====================================
               LEFT TITLE
@@ -122,7 +122,7 @@ export default function TechStack() {
             transition={{
               duration: 0.8,
             }}
-            className="w-[150px] shrink-0 md:w-[175px]"
+            className="w-full shrink-0 text-center md:w-[175px] md:text-left"
           >
             <h2 className="text-2xl font-bold leading-tight tracking-tight text-white md:text-3xl">
               MY TECH
@@ -167,7 +167,7 @@ export default function TechStack() {
               TECHNOLOGIES
           ===================================== */}
 
-          <div className="grid flex-1 grid-cols-5 gap-x-4 gap-y-5 sm:grid-cols-5 md:grid-cols-10">
+          <div className="grid flex-1 grid-cols-2 gap-x-5 gap-y-6 sm:grid-cols-3 md:grid-cols-10 md:gap-x-4 md:gap-y-5">
 
             {technologies.map((tech, index) => {
               const Icon = tech.icon;
@@ -209,7 +209,7 @@ export default function TechStack() {
                       repeat: Infinity,
                       ease: "easeInOut",
                     }}
-                    className="relative flex h-14 w-14 items-center justify-center rounded-lg border border-yellow-500/30 bg-black/35 backdrop-blur-sm transition-all duration-300 group-hover:border-yellow-400/80 group-hover:bg-yellow-500/5"
+                    className="relative flex h-14 w-14 items-center justify-center rounded-lg border border-yellow-500/30 bg-black/35 backdrop-blur-sm transition-all duration-300 group-hover:border-yellow-400/80 group-hover:bg-yellow-500/5 sm:h-16 sm:w-16 md:h-14 md:w-14"
                   >
 
                     {/* Neon glow */}
@@ -217,13 +217,13 @@ export default function TechStack() {
                     <div className="pointer-events-none absolute inset-0 rounded-lg opacity-0 shadow-[0_0_20px_rgba(245,184,46,0.35)] transition-opacity duration-300 group-hover:opacity-100" />
 
                     <Icon
-                      className={`relative z-10 text-[30px] ${tech.color}`}
+                      className={`relative z-10 text-[28px] sm:text-[30px] ${tech.color}`}
                     />
                   </motion.div>
 
                   {/* NAME */}
 
-                  <span className="mt-2 whitespace-nowrap text-[10px] font-medium text-white/75 transition-colors duration-300 group-hover:text-white">
+                  <span className="mt-2 text-center text-[10px] font-medium leading-tight text-white/75 transition-colors duration-300 group-hover:text-white">
                     {tech.name}
                   </span>
 

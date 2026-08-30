@@ -39,7 +39,7 @@ export default function WhatIDo() {
   return (
     <section
       id="services"
-      className="relative min-h-[390px] overflow-hidden bg-[#020812] md:min-h-[410px]"
+      className="relative min-h-[900px] overflow-hidden bg-[#020812] sm:min-h-[650px] md:min-h-[410px]"
     >
 
       {/* =====================================
@@ -155,7 +155,7 @@ export default function WhatIDo() {
             CARDS
         =================================== */}
 
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4 md:gap-4">
 
           {services.map((service, index) => {
             const Icon = service.icon;
@@ -205,7 +205,7 @@ export default function WhatIDo() {
                 <div
                   className="
                     relative
-                    min-h-[190px]
+                    min-h-[175px] md:min-h-[190px]
                     rounded-lg
                     border
                     border-cyan-400/40

@@ -1016,35 +1016,49 @@ export default function Thoughts() {
            TABLET
         ========================================= */
 
-        @media (max-width: 1100px) {
+        /* =========================================
+           TABLET
+        ========================================= */
+
+        @media (max-width: 1050px) and (min-width: 851px) {
+
+          .thoughts-section {
+           padding: 50px 3%;
+          }
 
           .thoughts-container {
-            grid-template-columns:
-              150px
-              1fr
-              250px;
-
-            gap: 18px;
+           grid-template-columns: 145px 1fr 235px;
+           gap: 18px;
           }
 
           .notes-wrapper {
-            gap: 12px;
+           gap: 10px;
           }
 
           .sticky-note {
-            width: 125px;
-            height: 135px;
-
-            padding-left: 10px;
-            padding-right: 10px;
+           width: 115px;
+           height: 130px;
+           padding: 28px 9px 14px;
           }
 
           .note-message {
-            font-size: 11px;
+           font-size: 10px;
+          }
+
+          .note-name {
+           font-size: 10px;
           }
 
           .thoughts-heading h2 {
-            font-size: 23px;
+           font-size: 23px;
+          }
+
+          .message-area {
+           padding: 16px;
+          }
+
+          .message-area h3 {
+           font-size: 22px;
           }
         }
 
@@ -1056,57 +1070,185 @@ export default function Thoughts() {
         @media (max-width: 850px) {
 
           .thoughts-section {
-            padding: 55px 20px;
+           min-height: auto;
+           padding: 55px 20px 60px;
           }
 
           .thoughts-container {
-            grid-template-columns: 1fr;
+           width: 100%;
+           max-width: 500px;
+           margin: 0 auto;
 
-            gap: 35px;
+           display: flex;
+           flex-direction: column;
+
+           gap: 35px;
           }
 
           .thoughts-heading {
-            text-align: center;
+           width: 100%;
+           text-align: center;
+
+           transform: translateY(-20px);
+          }
+
+          .show .thoughts-heading {
+           transform: translateY(0);
+          }
+
+          .thoughts-heading h2 {
+           font-size: 27px;
           }
 
           .heading-line,
           .heading-underline {
-            margin-left: auto;
-            margin-right: auto;
+           margin-left: auto;
+           margin-right: auto;
           }
 
           .notes-wrapper {
-            flex-wrap: wrap;
+           width: 100%;
 
-            gap: 25px;
+           display: grid;
+           grid-template-columns: repeat(2, minmax(0, 145px));
+
+           justify-content: center;
+           align-items: center;
+
+           gap: 28px 22px;
           }
 
           .sticky-note {
-            width: 145px;
-            height: 145px;
+           width: 145px;
+           height: 145px;
+
+           justify-self: center;
+          }
+
+          .note-message {
+           font-size: 12px;
+           line-height: 1.45;
+          }
+
+          .note-name {
+           font-size: 11px;
+           bottom: 14px;
           }
 
           .message-area {
-            width: min(100%, 350px);
+           width: 100%;
+           max-width: 360px;
 
-            margin: 0 auto;
+           min-height: 220px;
+
+           margin: 0 auto;
+          }
+
+          .message-area h3 {
+           font-size: 24px;
+          }
+
+          .thought-star {
+           font-size: 14px;
+          }
+
+          .star-1 {
+           left: 5%;
+           top: 20%;
+          }
+
+          .star-2 {
+           left: 4%;
+           top: 55%;
+          }
+
+          .star-3 {
+           left: 12%;
+           top: 38%;
+          }
+
+          .star-4 {
+           left: auto;
+           right: 7%;
+           top: 62%;
+          }
+
+          .star-5 {
+           right: 5%;
+           top: 15%;
           }
         }
 
 
-        @media (max-width: 400px) {
+        /* =========================================
+           SMALL MOBILE
+        ========================================= */
 
-          .sticky-note {
-            width: 130px;
-            height: 130px;
+        @media (max-width: 480px) {
+
+          .thoughts-section {
+           padding: 45px 15px 55px;
           }
 
-          .note-message {
-            font-size: 10px;
+          .thoughts-container {
+           gap: 30px;
           }
 
           .thoughts-heading h2 {
-            font-size: 25px;
+           font-size: 25px;
+          }
+
+          .notes-wrapper {
+           grid-template-columns: repeat(2, minmax(0, 135px));
+           gap: 24px 14px;
+          }
+
+          .sticky-note {
+           width: 135px;
+           height: 135px;
+
+           padding: 28px 10px 14px;
+          }
+
+          .note-message {
+           font-size: 10.5px;
+          }
+
+          .note-name {
+           font-size: 10px;
+           bottom: 13px;
+          }
+
+          .quote-mark {
+           top: 11px;
+           left: 10px;
+           font-size: 22px;
+          }
+
+          .message-area {
+           max-width: 100%;
+           padding: 16px;
+          }
+
+          .message-area h3 {
+           font-size: 22px;
+          }
+        }
+
+
+        /* =========================================
+           VERY SMALL PHONES
+        ========================================= */
+
+        @media (max-width: 350px) {
+
+          .notes-wrapper {
+           grid-template-columns: 1fr;
+          }
+
+          .sticky-note {
+           width: 145px;
+           height: 145px;
           }
         }
 

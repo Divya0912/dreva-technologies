@@ -121,9 +121,9 @@ export default function About() {
           MAIN CONTENT
       ===================================== */}
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-6 py-20 md:px-12">
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-5 py-20 sm:px-6 md:px-12">
 
-        <div className="grid w-full items-center gap-12 lg:grid-cols-[0.95fr_1.45fr]">
+        <div className="grid w-full items-center gap-8 sm:gap-10 lg:grid-cols-[0.95fr_1.45fr] lg:gap-12">
 
           {/* =====================================
               LEFT SIDE
@@ -146,7 +146,7 @@ export default function About() {
               duration: 1,
               ease: "easeOut",
             }}
-            className="max-w-md"
+            className="w-full max-w-md"
           >
 
             {/* TITLE */}
@@ -167,7 +167,7 @@ export default function About() {
                 duration: 0.8,
               }}
             >
-              <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
 
                 ABOUT{" "}
 
@@ -222,7 +222,7 @@ export default function About() {
                 delay: 0.3,
                 duration: 0.8,
               }}
-              className="mt-8 max-w-sm text-sm leading-7 text-white/75 md:text-base"
+              className="mt-6 max-w-sm text-sm leading-6 text-white/75 sm:mt-8 sm:leading-7 md:text-base"
             >
               I’m a detail-oriented Software Engineering graduate with hands-on
               experience in full-stack web development, IT support, and data
@@ -257,7 +257,7 @@ export default function About() {
               whileTap={{
                 scale: 0.97,
               }}
-              className="mt-7 inline-flex items-center gap-4 rounded-xl border border-pink-500/70 bg-pink-950/20 px-6 py-3 text-sm font-medium text-white backdrop-blur-md transition"
+              className="mt-6 inline-flex w-full max-w-[230px] items-center justify-center gap-4 rounded-xl border border-pink-500/70 bg-pink-950/20 px-5 py-3 text-sm font-medium text-white backdrop-blur-md transition sm:mt-7 sm:w-auto sm:max-w-none sm:px-6"
             >
               Know More About Me
 
@@ -303,7 +303,7 @@ export default function About() {
                     boxShadow:
                       "0 0 30px rgba(236,72,153,0.18)",
                   }}
-                  className="group relative min-h-[105px] overflow-hidden rounded-xl border border-pink-500/35 bg-[#10030d]/55 p-5 backdrop-blur-md transition-all duration-300"
+                  className="group relative min-h-[105px] overflow-hidden rounded-xl border border-pink-500/35 bg-[#10030d]/55 p-4 backdrop-blur-md transition-all duration-300 sm:p-5"
                 >
 
                   {/* Neon border glow */}
@@ -312,7 +312,7 @@ export default function About() {
                     <div className="absolute inset-0 rounded-xl border border-pink-400/60 shadow-[inset_0_0_20px_rgba(236,72,153,0.08)]" />
                   </div>
 
-                  <div className="flex items-start gap-5">
+                  <div className="flex items-start gap-3 sm:gap-5">
 
                     {/* ICON */}
 
@@ -341,7 +341,7 @@ export default function About() {
                         {card.title}
                       </h3>
 
-                      <p className="mt-2 text-xs leading-5 text-white/55 md:text-[13px]">
+                      <p className="mt-1.5 text-xs leading-5 text-white/55 md:mt-2 md:text-[13px]">
                         {card.text}
                       </p>
                     </div>

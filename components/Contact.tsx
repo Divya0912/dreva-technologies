@@ -44,7 +44,6 @@ export default function Contact() {
       id="contact"
       className={`contact-section ${visible ? "show" : ""}`}
     >
-      
       {/* =========================================
           BACKGROUND
       ========================================= */}
@@ -97,7 +96,6 @@ export default function Contact() {
 
         </div>
 
-
         {/* =====================================
             CONTACT INFO
         ===================================== */}
@@ -116,7 +114,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://wa.me/601111571676?text=Hi%20Divya%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
+            href="https://wa.me/601111571676?text=Hi%20Divya%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch"
             target="_blank"
             rel="noopener noreferrer"
             className="info-item contact-link"
@@ -138,9 +136,8 @@ export default function Contact() {
 
         </div>
 
-
         {/* =====================================
-            PAPER PLANE DECORATION
+            PAPER PLANE
         ===================================== */}
         <div className="plane-area">
 
@@ -156,14 +153,13 @@ export default function Contact() {
 
       </div>
 
-
       {/* =========================================
           FOOTER
       ========================================= */}
       <div className="contact-footer">
 
         <div className="copyright">
-           © {new Date().getFullYear()} Divya Sri. All rights reserved.
+          © {new Date().getFullYear()} Divya Sri. All rights reserved.
         </div>
 
         <div className="heart">
@@ -176,7 +172,6 @@ export default function Contact() {
 
       </div>
 
-
       {/* =========================================
           BACK TO TOP
       ========================================= */}
@@ -188,11 +183,14 @@ export default function Contact() {
         ↑
       </button>
 
-
       {/* =========================================
           STYLES
       ========================================= */}
       <style jsx>{`
+
+        * {
+          box-sizing: border-box;
+        }
 
         /* =========================================
            SECTION
@@ -209,14 +207,14 @@ export default function Contact() {
 
           background: #020817;
 
-          box-sizing: border-box;
-
           padding: 30px 5% 18px;
+
+          box-sizing: border-box;
         }
 
 
         /* =========================================
-           YOUR BACKGROUND IMAGE
+           BACKGROUND
         ========================================= */
 
         .contact-bg {
@@ -236,13 +234,13 @@ export default function Contact() {
 
           transform: scale(1.02);
 
-          animation: backgroundPulse 10s ease-in-out infinite;
+          animation:
+            backgroundPulse 10s ease-in-out infinite;
 
           pointer-events: none;
         }
 
 
-        /* Dark overlay keeps text readable */
         .contact-section::after {
           content: "";
 
@@ -300,7 +298,6 @@ export default function Contact() {
         .p1 {
           left: 12%;
           top: 25%;
-          animation-delay: 0s;
         }
 
         .p2 {
@@ -468,7 +465,7 @@ export default function Contact() {
 
 
         /* =========================================
-           GET IN TOUCH BUTTON
+           BUTTON
         ========================================= */
 
         .contact-button {
@@ -533,7 +530,7 @@ export default function Contact() {
 
 
         /* =========================================
-           CONTACT INFO BOX
+           CONTACT INFO
         ========================================= */
 
         .contact-info {
@@ -542,8 +539,6 @@ export default function Contact() {
           min-height: 160px;
 
           padding: 17px 19px;
-
-          box-sizing: border-box;
 
           border-radius: 11px;
 
@@ -618,33 +613,45 @@ export default function Contact() {
           color: rgba(255,255,255,0.86);
 
           font-size: 11px;
+
+          min-width: 0;
         }
 
+
         /* =========================================
-           CLICKABLE CONTACT INFO
+           CONTACT LINKS
         ========================================= */
 
         .contact-link {
           text-decoration: none;
+
           color: inherit;
+
           cursor: pointer;
+
           transition:
             transform 0.25s ease,
             color 0.25s ease,
             text-shadow 0.25s ease;
         }
 
+
         .contact-link:hover {
           transform: translateX(5px);
+
           color: #42cfff;
+
           text-shadow:
-            0 0 8px rgba(66, 207, 255, 0.8),
-            0 0 18px rgba(66, 207, 255, 0.4);
+            0 0 8px rgba(66,207,255,0.8),
+            0 0 18px rgba(66,207,255,0.4);
         }
 
+
         .contact-link .info-icon {
-          transition: transform 0.25s ease;
+          transition:
+            transform 0.25s ease;
         }
+
 
         .contact-link:hover .info-icon {
           transform: scale(1.15);
@@ -653,6 +660,8 @@ export default function Contact() {
 
         .info-icon {
           width: 18px;
+
+          min-width: 18px;
 
           text-align: center;
 
@@ -673,6 +682,8 @@ export default function Contact() {
         .online-dot {
           width: 6px;
           height: 6px;
+
+          min-width: 6px;
 
           margin-left: 2px;
 
@@ -697,9 +708,11 @@ export default function Contact() {
           position: absolute;
 
           left: 0;
+
           top: 15px;
 
           width: 2px;
+
           height: 45px;
 
           background: #24eaff;
@@ -714,7 +727,7 @@ export default function Contact() {
 
 
         /* =========================================
-           PLANE
+           PAPER PLANE
         ========================================= */
 
         .plane-area {
@@ -803,9 +816,11 @@ export default function Contact() {
 
           bottom: 20px;
 
-          border-left: 2px dashed rgba(60,220,255,0.5);
+          border-left:
+            2px dashed rgba(60,220,255,0.5);
 
-          border-bottom: 2px dashed rgba(60,220,255,0.5);
+          border-bottom:
+            2px dashed rgba(60,220,255,0.5);
 
           border-radius:
             0 0 0 60px;
@@ -849,7 +864,8 @@ export default function Contact() {
 
           bottom: 17px;
 
-          transform: translateX(-50%);
+          transform:
+            translateX(-50%);
 
           width: 100%;
 
@@ -865,7 +881,8 @@ export default function Contact() {
 
           font-size: 10px;
 
-          color: rgba(255,255,255,0.65);
+          color:
+            rgba(255,255,255,0.65);
 
           white-space: nowrap;
         }
@@ -904,7 +921,8 @@ export default function Contact() {
 
           border-radius: 50%;
 
-          border: 1px solid rgba(80,210,255,0.65);
+          border:
+            1px solid rgba(80,210,255,0.65);
 
           background:
             linear-gradient(
@@ -945,7 +963,6 @@ export default function Contact() {
         ========================================= */
 
         @keyframes backgroundPulse {
-
           0%,
           100% {
             transform: scale(1.02);
@@ -958,7 +975,6 @@ export default function Contact() {
 
 
         @keyframes particleFloat {
-
           0%,
           100% {
             opacity: 0.25;
@@ -973,7 +989,6 @@ export default function Contact() {
 
 
         @keyframes starPulse {
-
           0%,
           100% {
             transform: scale(1);
@@ -981,14 +996,16 @@ export default function Contact() {
           }
 
           50% {
-            transform: scale(1.25) rotate(10deg);
+            transform:
+              scale(1.25)
+              rotate(10deg);
+
             opacity: 1;
           }
         }
 
 
         @keyframes arrowMove {
-
           0%,
           100% {
             transform: translateX(0);
@@ -1001,7 +1018,6 @@ export default function Contact() {
 
 
         @keyframes onlinePulse {
-
           0%,
           100% {
             transform: scale(1);
@@ -1016,7 +1032,6 @@ export default function Contact() {
 
 
         @keyframes infoGlowMove {
-
           0% {
             top: 10px;
           }
@@ -1032,7 +1047,6 @@ export default function Contact() {
 
 
         @keyframes planeFloat {
-
           0%,
           100% {
             transform:
@@ -1049,7 +1063,6 @@ export default function Contact() {
 
 
         @keyframes planeGlow {
-
           0%,
           100% {
             filter:
@@ -1067,7 +1080,6 @@ export default function Contact() {
 
 
         @keyframes pathDot {
-
           0% {
             left: 0;
             top: 100%;
@@ -1086,7 +1098,6 @@ export default function Contact() {
 
 
         @keyframes heartBeat {
-
           0%,
           100% {
             transform: scale(1);
@@ -1137,61 +1148,172 @@ export default function Contact() {
         @media (max-width: 650px) {
 
           .contact-section {
-            min-height: 600px;
+            min-height: auto;
 
             padding:
-              50px 25px 80px;
+              55px 20px
+              95px;
           }
 
 
           .contact-container {
-            grid-template-columns: 1fr;
+            width: 100%;
 
-            gap: 30px;
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            gap: 32px;
 
             text-align: center;
           }
 
 
+          /* LEFT CONTENT */
+
+          .contact-left {
+            width: 100%;
+
+            max-width: 420px;
+          }
+
+
           .contact-left h2 {
-            font-size: 27px;
+            font-size: 26px;
+
+            line-height: 1.1;
           }
 
 
           .contact-left h2 span {
-            font-size: 30px;
+            font-size: 29px;
+          }
+
+
+          .contact-left p {
+            margin:
+              14px auto
+              18px;
+
+            max-width: 320px;
+
+            font-size: 11px;
+
+            line-height: 1.6;
           }
 
 
           .small-star {
-            right: 15%;
+            right: 8%;
+
+            top: 12px;
+
+            font-size: 15px;
           }
 
 
           .contact-button {
             margin: 0 auto;
+
+            width: 135px;
+
+            height: 36px;
           }
 
+
+          /* CONTACT INFO */
 
           .contact-info {
             width: 100%;
 
-            max-width: 350px;
+            max-width: 360px;
 
-            margin: 0 auto;
+            min-height: auto;
+
+            padding:
+              19px 17px;
 
             text-align: left;
+
+            border-radius: 12px;
           }
 
 
+          .contact-info h3 {
+            font-size: 13px;
+
+            margin-bottom: 14px;
+          }
+
+
+          .info-item {
+            width: 100%;
+
+            margin: 11px 0;
+
+            font-size: 10px;
+
+            gap: 9px;
+          }
+
+
+          .info-item span:last-child {
+            overflow-wrap: anywhere;
+          }
+
+
+          .available {
+            align-items: flex-start;
+          }
+
+
+          .available > span:nth-child(2) {
+            flex: 1;
+          }
+
+
+          /* HIDE PLANE */
+
+          .plane-area {
+            display: none;
+          }
+
+
+          /* FOOTER */
+
           .contact-footer {
-            bottom: 15px;
+            position: absolute;
+
+            left: 20px;
+            right: 20px;
+
+            bottom: 18px;
+
+            transform: none;
+
+            width: auto;
+
+            max-width: none;
+
+            display: flex;
 
             flex-direction: column;
 
-            gap: 6px;
+            justify-content: center;
 
-            font-size: 9px;
+            align-items: center;
+
+            gap: 5px;
+
+            font-size: 8px;
+
+            line-height: 1.4;
+
+            white-space: normal;
+
+            text-align: center;
           }
 
 
@@ -1200,15 +1322,91 @@ export default function Contact() {
           }
 
 
+          .copyright,
+          .built {
+            max-width: 100%;
+          }
+
+
+          /* BACK TO TOP */
+
           .back-top {
-            width: 42px;
-            height: 42px;
+            width: 40px;
 
-            right: 20px;
+            height: 40px;
 
-            bottom: 75px;
+            right: 18px;
 
-            font-size: 21px;
+            bottom: 72px;
+
+            font-size: 20px;
+          }
+        }
+
+
+        /* =========================================
+           SMALL MOBILE
+        ========================================= */
+
+        @media (max-width: 400px) {
+
+          .contact-section {
+            padding:
+              48px 16px
+              90px;
+          }
+
+
+          .contact-left h2 {
+            font-size: 24px;
+          }
+
+
+          .contact-left h2 span {
+            font-size: 27px;
+          }
+
+
+          .contact-left p {
+            font-size: 10px;
+          }
+
+
+          .contact-info {
+            max-width: 100%;
+
+            padding:
+              17px 14px;
+          }
+
+
+          .info-item {
+            font-size: 9px;
+
+            gap: 8px;
+          }
+
+
+          .info-icon {
+            font-size: 14px;
+          }
+
+
+          .contact-footer {
+            font-size: 7.5px;
+          }
+
+
+          .back-top {
+            width: 38px;
+
+            height: 38px;
+
+            right: 14px;
+
+            bottom: 68px;
+
+            font-size: 18px;
           }
         }
 

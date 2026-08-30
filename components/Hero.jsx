@@ -20,7 +20,7 @@ export default function Hero() {
       ========================================= */}
 
       <motion.div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        className="absolute inset-0 bg-cover bg-[center_top] bg-no-repeat md:bg-center"
         style={{
           backgroundImage: "url('/images/hero-bg.png')",
         }}
@@ -172,7 +172,7 @@ export default function Hero() {
           HERO CONTENT
       ========================================= */}
 
-      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-6 md:px-12">
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-5 sm:px-6 md:px-12">
 
         <motion.div
           initial={{
@@ -187,7 +187,7 @@ export default function Hero() {
             duration: 1,
             ease: "easeOut",
           }}
-          className="max-w-xl pt-10"
+          className="w-full max-w-xl pt-16 sm:pt-10"
         >
 
           {/* Greeting */}
@@ -207,7 +207,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.8 }}
-            className="text-5xl font-bold tracking-tight text-white sm:text-6xl md:text-7xl"
+            className="text-[42px] font-bold leading-tight tracking-tight text-white sm:text-6xl md:text-7xl"
           >
             Divya{" "}
             <span className="bg-gradient-to-r from-purple-400 via-fuchsia-400 to-pink-400 bg-clip-text text-transparent">
@@ -232,7 +232,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7 }}
-            className="mt-6 max-w-md text-sm leading-7 text-white/65 md:text-base"
+            className="mt-5 max-w-md text-sm leading-6 text-white/70 sm:leading-7 md:text-base"
           >
             Software Engineering graduate with hands-on experience in
             full-stack web development, IT support, and data management.
@@ -247,7 +247,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.9 }}
-            className="mt-8 flex flex-wrap gap-4"
+            className="mt-7 flex flex-col gap-3 sm:flex-row sm:gap-4"
           >
 
             {/* VIEW MY WORK */}
@@ -261,7 +261,7 @@ export default function Hero() {
               whileTap={{
                 scale: 0.97,
               }}
-              className="rounded-xl bg-gradient-to-r from-purple-500 to-fuchsia-500 px-6 py-3 text-sm font-semibold text-white"
+              className="w-full rounded-xl bg-gradient-to-r from-purple-500 to-fuchsia-500 px-6 py-3 text-sm font-semibold text-white sm:w-auto"
             >
               View My Work →
             </motion.a>
@@ -278,7 +278,7 @@ export default function Hero() {
               whileTap={{
                 scale: 0.97,
               }}
-              className="rounded-xl border border-purple-400/40 bg-black/20 px-6 py-3 text-sm text-white backdrop-blur-md"
+              className="w-full rounded-xl border border-purple-400/40 bg-black/20 px-6 py-3 text-sm text-white backdrop-blur-md sm:w-auto"
             >
               Download CV ↓
             </motion.a>
@@ -293,7 +293,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.1 }}
-            className="mt-8 flex items-center gap-4"
+            className="mt-7 flex items-center gap-4 pb-8 sm:mt-8"
           >
 
             <span className="text-xs text-white/50">
